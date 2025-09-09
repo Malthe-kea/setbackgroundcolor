@@ -39,6 +39,7 @@ function setBackgroundColor() {
     inpColorValue.value = bdy.style.backgroundColor;
     bdy.style.backgroundColor = col;
     pbCol.style.color = col;
+    console.log("fra setbackground.js")
 }
 
 function increaseFont() {
