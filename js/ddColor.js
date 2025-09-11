@@ -8,6 +8,7 @@ console.log(ddColor);
 
 let bdy = document.querySelector("body");
 console.log(bdy);
+
 function addColors() {
     ddColor.innerHTML = "";
     colArray.forEach(fillDropdown);
@@ -24,6 +25,7 @@ function setBackgroundColor() {
     const selindex = ddColor.selectedIndex;
     const selectedOption = ddColor.options[selindex];
     const color = selectedOption.innerText;
+    console.log(color);
     bdy.style.backgroundColor = color;
 }
 
